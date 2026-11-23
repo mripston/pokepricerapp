@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] Is It Worth Grading Pokémon Cards? | buying-selling | is it worth grading pokemon cards
 - [ ] What Is a Shadowless Pokémon Card? | collecting-guides | shadowless pokemon card
 - [ ] How to Read a Pokémon Card: Numbers, Symbols and Set Codes | how-to | how to read a pokemon card
 - [ ] What Are Bulk Pokémon Cards and What Are They Worth? | card-values | bulk pokemon cards worth
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] How to Spot Fake Pokémon Cards | how-to | how to tell if a pokemon card is fake | 2026-11-16
 - [x] Where to Sell Pokémon Cards: Options by Card Value | buying-selling | where to sell pokemon cards | 2026-11-17
 - [x] Pokémon Card Condition Guide: Near Mint to Damaged | collecting-guides | pokemon card condition guide | 2026-11-18
+- [x] Is It Worth Grading Pokémon Cards? | buying-selling | is it worth grading pokemon cards | 2026-11-23
