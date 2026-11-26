@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] PSA vs BGS vs CGC: Which Grading Company Should You Use? | buying-selling | psa vs bgs vs cgc pokemon
 - [ ] What Is a Secret Rare Pokémon Card? | collecting-guides | secret rare pokemon card
 - [ ] How to Store Pokémon Cards So They Keep Their Value | how-to | how to store pokemon cards
 - [ ] What Is an Illustration Rare? Pokémon Rarity Tiers Explained | collecting-guides | illustration rare pokemon
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] What Is a Shadowless Pokémon Card? | collecting-guides | shadowless pokemon card | 2026-11-23
 - [x] How to Read a Pokémon Card: Numbers, Symbols and Set Codes | how-to | how to read a pokemon card | 2026-11-24
 - [x] What Are Bulk Pokémon Cards and What Are They Worth? | card-values | bulk pokemon cards worth | 2026-11-25
+- [x] PSA vs BGS vs CGC Pokémon Grading: Which Company to Use | buying-selling | psa vs bgs vs cgc pokemon | 2026-11-26
