@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] How to Sell Pokémon Cards on eBay | buying-selling | how to sell pokemon cards on ebay
 - [ ] TCGplayer Market Price Explained | card-values | tcgplayer market price meaning
 - [ ] What Does Holo Rare Mean on a Pokémon Card? | collecting-guides | holo rare pokemon card meaning
 - [ ] How to Organise a Pokémon Card Collection | how-to | how to organize pokemon cards
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] What Is a Secret Rare Pokémon Card? | collecting-guides | secret rare pokemon card | 2026-11-27
 - [x] How to Store Pokémon Cards So They Keep Their Value | how-to | how to store pokemon cards | 2026-11-30
 - [x] What Is an Illustration Rare? Pokémon Rarity Tiers Explained | collecting-guides | illustration rare pokemon | 2026-12-01
+- [x] How to Sell Pokémon Cards on eBay: A Step-by-Step Guide | buying-selling | how to sell pokemon cards on ebay | 2026-12-02
