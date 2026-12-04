@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] What Does Holo Rare Mean on a Pokémon Card? | collecting-guides | holo rare pokemon card meaning
 - [ ] How to Organise a Pokémon Card Collection | how-to | how to organize pokemon cards
 - [ ] Are Japanese Pokémon Cards Worth More Than English? | card-values | japanese pokemon cards worth
 - [ ] What Is a Master Set in Pokémon Cards? | collecting-guides | pokemon master set
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] What Is an Illustration Rare? Pokémon Rarity Tiers Explained | collecting-guides | illustration rare pokemon | 2026-12-01
 - [x] How to Sell Pokémon Cards on eBay: A Step-by-Step Guide | buying-selling | how to sell pokemon cards on ebay | 2026-12-02
 - [x] TCGplayer Market Price Explained | card-values | tcgplayer market price meaning | 2026-12-03
+- [x] What Does Holo Rare Mean on a Pokémon Card? | collecting-guides | holo rare pokemon card meaning | 2026-12-04
