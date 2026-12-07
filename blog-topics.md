@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] How to Organise a Pokémon Card Collection | how-to | how to organize pokemon cards
 - [ ] Are Japanese Pokémon Cards Worth More Than English? | card-values | japanese pokemon cards worth
 - [ ] What Is a Master Set in Pokémon Cards? | collecting-guides | pokemon master set
 - [ ] How to Find the Set of a Pokémon Card | how-to | how to find pokemon card set
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] How to Sell Pokémon Cards on eBay: A Step-by-Step Guide | buying-selling | how to sell pokemon cards on ebay | 2026-12-02
 - [x] TCGplayer Market Price Explained | card-values | tcgplayer market price meaning | 2026-12-03
 - [x] What Does Holo Rare Mean on a Pokémon Card? | collecting-guides | holo rare pokemon card meaning | 2026-12-04
+- [x] How to Organize Pokémon Cards: 5 Sorting Methods That Work | how-to | how to organize pokemon cards | 2026-12-07
