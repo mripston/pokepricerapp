@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] What Is a Master Set in Pokémon Cards? | collecting-guides | pokemon master set
 - [ ] How to Find the Set of a Pokémon Card | how-to | how to find pokemon card set
 - [ ] Why Pokémon Card Prices Go Up and Down | card-values | why do pokemon card prices change
 - [ ] Pokémon Card Sleeves, Top Loaders and Binders: What to Use | how-to | best way to protect pokemon cards
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] What Does Holo Rare Mean on a Pokémon Card? | collecting-guides | holo rare pokemon card meaning | 2026-12-04
 - [x] How to Organize Pokémon Cards: 5 Sorting Methods That Work | how-to | how to organize pokemon cards | 2026-12-07
 - [x] Are Japanese Pokémon Cards Worth More Than English? | card-values | japanese pokemon cards worth | 2026-12-08
+- [x] What Is a Master Set in Pokémon Cards? | collecting-guides | pokemon master set | 2026-12-09
