@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] How to Sell a Pokémon Card Collection in Bulk | buying-selling | sell pokemon card collection
 - [ ] What Are Pokémon Promo Cards and Are They Valuable? | card-values | pokemon promo cards worth
 - [ ] What Is Centering on a Pokémon Card? | collecting-guides | pokemon card centering
 - [ ] How to Check Pokémon Card Prices on Your Phone | how-to | check pokemon card prices
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] How to Find the Set of a Pokémon Card | how-to | how to find pokemon card set | 2026-12-10
 - [x] Why Pokémon Card Prices Go Up and Down | card-values | why do pokemon card prices change | 2026-12-11
 - [x] Pokémon Card Sleeves, Top Loaders and Binders: What to Use | how-to | best way to protect pokemon cards | 2026-12-14
+- [x] How to Sell a Pokémon Card Collection in Bulk | buying-selling | sell pokemon card collection | 2026-12-15
