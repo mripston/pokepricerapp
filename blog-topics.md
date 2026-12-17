@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] What Is Centering on a Pokémon Card? | collecting-guides | pokemon card centering
 - [ ] How to Check Pokémon Card Prices on Your Phone | how-to | check pokemon card prices
 - [ ] Are Energy Cards Worth Anything? | card-values | are pokemon energy cards worth anything
 - [ ] How to Trade Pokémon Cards Fairly | buying-selling | how to trade pokemon cards fairly
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] Pokémon Card Sleeves, Top Loaders and Binders: What to Use | how-to | best way to protect pokemon cards | 2026-12-14
 - [x] How to Sell a Pokémon Card Collection in Bulk | buying-selling | sell pokemon card collection | 2026-12-15
 - [x] What Are Pokémon Promo Cards and Are They Valuable? | card-values | pokemon promo cards worth | 2026-12-16
+- [x] What Is Centering on a Pokémon Card? | collecting-guides | pokemon card centering | 2026-12-17
