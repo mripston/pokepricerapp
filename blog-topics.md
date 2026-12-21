@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] Are Energy Cards Worth Anything? | card-values | are pokemon energy cards worth anything
 - [ ] How to Trade Pokémon Cards Fairly | buying-selling | how to trade pokemon cards fairly
 - [ ] What Are Pokémon ex, V, VMAX and VSTAR Cards? | collecting-guides | pokemon ex v vmax vstar difference
 - [ ] How to Clean a Pokémon Card Without Damaging It | how-to | how to clean pokemon cards
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] What Are Pokémon Promo Cards and Are They Valuable? | card-values | pokemon promo cards worth | 2026-12-16
 - [x] What Is Centering on a Pokémon Card? | collecting-guides | pokemon card centering | 2026-12-17
 - [x] How to Check Pokémon Card Prices on Your Phone | how-to | check pokemon card prices | 2026-12-18
+- [x] Are Energy Cards Worth Anything? | card-values | are pokemon energy cards worth anything | 2026-12-21
