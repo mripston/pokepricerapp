@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] What Are Pokémon ex, V, VMAX and VSTAR Cards? | collecting-guides | pokemon ex v vmax vstar difference
 - [ ] How to Clean a Pokémon Card Without Damaging It | how-to | how to clean pokemon cards
 - [ ] Are Trainer Cards Worth Money? | card-values | pokemon trainer cards worth money
 - [ ] Buying Pokémon Singles vs Booster Packs | buying-selling | pokemon singles vs packs
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] How to Check Pokémon Card Prices on Your Phone | how-to | check pokemon card prices | 2026-12-18
 - [x] Are Energy Cards Worth Anything? | card-values | are pokemon energy cards worth anything | 2026-12-21
 - [x] How to Trade Pokémon Cards Fairly | buying-selling | how to trade pokemon cards fairly | 2026-12-22
+- [x] What Are Pokémon ex, V, VMAX and VSTAR Cards? | collecting-guides | pokemon ex v vmax vstar difference | 2026-12-23
