@@ -7,7 +7,6 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 
 ## Queue
 
-- [ ] Buying Pokémon Singles vs Booster Packs | buying-selling | pokemon singles vs packs
 - [ ] What Is a Full Art Pokémon Card? | collecting-guides | full art pokemon card
 - [ ] How to Ship Pokémon Cards Safely | how-to | how to ship pokemon cards
 - [ ] Raw vs Graded Pokémon Cards: Price Differences Explained | card-values | raw vs graded pokemon cards
@@ -50,3 +49,4 @@ Categories: `card-values`, `collecting-guides`, `how-to`, `buying-selling`, `set
 - [x] What Are Pokémon ex, V, VMAX and VSTAR Cards? | collecting-guides | pokemon ex v vmax vstar difference | 2026-12-23
 - [x] How to Clean a Pokémon Card Without Damaging It | how-to | how to clean pokemon cards | 2026-12-24
 - [x] Are Trainer Cards Worth Money? | card-values | pokemon trainer cards worth money | 2026-12-25
+- [x] Buying Pokémon Singles vs Booster Packs | buying-selling | pokemon singles vs packs | 2026-12-28
